@@ -6,7 +6,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Chokas Apps — AI Video Creator &amp; Editor | AI UGC Ads | AI Filmmaker | short-form | ComfyUI</title>
+    <title>Chokas Apps AI Studio — AI Video, UGC Ads &amp; AI Filmmaking</title>
+    <meta name="description" content="Chokas Apps AI Studio makes AI video ads, vertical micro-dramas, virtual influencers and product imagery for brands and agencies.">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicons/favicon-32x32.png">
@@ -27,16 +28,9 @@
 
       .navbar { background: #fff; }
       .navbar-brand img { height: 34px; }
+      .brand-suffix { color: var(--chokas-navy); font-weight: 600; font-size: 1.1rem; margin-left: .4rem; vertical-align: middle; }
 
-      .btn-chokas {
-        background: var(--chokas-navy);
-        color: #fff;
-        border: none;
-        font-weight: 500;
-        padding: .65rem 1.5rem;
-        border-radius: 6px;
-        transition: background .2s ease;
-      }
+      .btn-chokas { background: var(--chokas-navy); color: #fff; border: none; font-weight: 500; padding: .65rem 1.5rem; border-radius: 6px; transition: background .2s ease; }
       .btn-chokas:hover { background: #14004f; color: #fff; }
 
       .text-gold { color: var(--chokas-gold); }
@@ -46,19 +40,7 @@
       .hero h1 { font-weight: 600; line-height: 1.15; color: var(--chokas-navy); }
       .hero h1 span { color: var(--chokas-gold); background: var(--chokas-navy); padding: 0 .3rem; border-radius: 4px; }
 
-      .placeholder-media {
-        aspect-ratio: 16/10;
-        background: repeating-linear-gradient(45deg, #f1f1f4, #f1f1f4 12px, #e6e6ec 12px, #e6e6ec 24px);
-        border: 1px dashed #c9c9d6;
-        border-radius: 10px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        color: #8a8aa3;
-        font-size: .85rem;
-        text-align: center;
-        padding: 1rem;
-      }
+      .placeholder-media { aspect-ratio: 16/10; background: repeating-linear-gradient(45deg, #f1f1f4, #f1f1f4 12px, #e6e6ec 12px, #e6e6ec 24px); border: 1px dashed #c9c9d6; border-radius: 10px; display: flex; align-items: center; justify-content: center; color: #8a8aa3; font-size: .85rem; text-align: center; padding: 1rem; }
 
       .proof-strip { border-top: 1px solid #ececf2; border-bottom: 1px solid #ececf2; padding: 2rem 0; }
       .proof-strip .stat-num { font-weight: 700; font-size: 2rem; color: var(--chokas-navy); }
@@ -67,15 +49,7 @@
       .work-grid .placeholder-media { margin-bottom: .75rem; }
       .work-grid .cap { font-size: .85rem; color: #6b6b80; }
 
-      .capability-pill {
-        display: inline-block;
-        border: 1px solid #dcdce6;
-        border-radius: 999px;
-        padding: .35rem 1rem;
-        font-size: .85rem;
-        margin: .25rem;
-        color: var(--chokas-navy);
-      }
+      .capability-pill { display: inline-block; border: 1px solid #dcdce6; border-radius: 999px; padding: .35rem 1rem; font-size: .85rem; margin: .25rem; color: var(--chokas-navy); }
 
       .quote-card { background: #f8f8fb; border-radius: 10px; padding: 1.75rem; height: 100%; }
       .quote-card p.quote-text { font-style: italic; color: #34344a; }
@@ -83,50 +57,35 @@
 
       .cta-band { padding: 4.5rem 0; }
       .cta-band h2 { color: #fff; font-weight: 600; }
-      .cta-band .btn-outline-gold {
-        border: 1.5px solid var(--chokas-gold);
-        color: var(--chokas-gold);
-        background: transparent;
-        padding: .65rem 1.5rem;
-        border-radius: 6px;
-        font-weight: 500;
-      }
+      .cta-band .btn-outline-gold { border: 1.5px solid var(--chokas-gold); color: var(--chokas-gold); background: transparent; padding: .65rem 1.5rem; border-radius: 6px; font-weight: 500; }
       .cta-band .btn-outline-gold:hover { background: var(--chokas-gold); color: var(--chokas-navy); }
 
-      .placeholder-tag {
-        display: inline-block;
-        background: #fff3cf;
-        color: #7a5b00;
-        font-size: .7rem;
-        font-weight: 600;
-        text-transform: uppercase;
-        letter-spacing: .04em;
-        padding: .15rem .5rem;
-        border-radius: 4px;
-        margin-bottom: .5rem;
-      }
+      .placeholder-tag { display: inline-block; background: #fff3cf; color: #7a5b00; font-size: .7rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; padding: .15rem .5rem; border-radius: 4px; margin-bottom: .5rem; }
 
       /* Bootstrap's .ratio utility only ships 1x1/4x3/16x9/21x9 — 9:16 (vertical/Shorts) needs a manual pair.
          This theme's compiled CSS uses --aspect-ratio (not the newer --bs-aspect-ratio), confirmed in theme.css */
       .ratio-9x16 { --aspect-ratio: 177.78%; }
     </style>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-ND9Q289P"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-ND9Q289P');</script>
+    <!-- End Google Tag Manager -->
   </head>
 
 
   <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-ND9Q289P" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <main class="main" id="top">
 
       <!-- ============================================ NAV ============================================ -->
       <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3" data-navbar-on-scroll="data-navbar-on-scroll">
         <div class="container">
-          <a class="navbar-brand" href="#"><img src="assets/img/icons/logo.png" alt="Chokas Apps" /></a>
+          <a class="navbar-brand" href="#"><img src="assets/img/icons/logo.png" alt="Chokas Apps" /><span class="brand-suffix">AI Studio</span></a>
           <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
           <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav mx-auto pt-2 pt-lg-0">
@@ -144,12 +103,12 @@
           <div class="row flex-center">
             <div class="col-lg-6 order-lg-2">
               <div class="ratio ratio-16x9" style="border-radius:10px; overflow:hidden;">
-                <iframe src="https://www.youtube-nocookie.com/embed/4prCODD5Dc4?rel=0&modestbranding=1" title="Chokas Apps — hero reel" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <iframe src="https://www.youtube-nocookie.com/embed/4prCODD5Dc4?rel=0&modestbranding=1" title="Chokas Apps AI Studio — hero reel" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
               </div>
             </div>
             <div class="col-lg-6 order-lg-1 mt-5 mt-lg-0 text-center text-lg-start">
               <h1 class="display-5">AI-generated product &amp; short-form video —<br><span>studio quality, days not weeks</span></h1>
-              <p class="fs-4 text-700 mt-3">From UGC-style ads and claymation or 3D Pixar-style spots to vertical micro-dramas and AI virtual influencers, we produce scroll-stopping video and product imagery for brands and agencies using ComfyUI, custom LoRA training, MiniMax H3, Seedance and Higgsfield. Studio-quality results without the cost or wait of a traditional shoot.</p>
+              <p class="fs-4 text-700 mt-3">Chokas Apps AI Studio creates scroll-stopping video and product imagery for brands and agencies, from UGC-style ads and claymation or 3D Pixar-style spots to vertical micro-dramas and AI virtual influencers. We work with ComfyUI, custom LoRA training, MiniMax H3, Seedance and Higgsfield to deliver studio-quality results without the cost or wait of a traditional shoot.</p>
               <div class="mt-4">
                 <a href="#contact" class="btn btn-chokas btn-lg me-2">Start a project</a>
                 <a href="#work" class="btn btn-link text-decoration-none">See the work &darr;</a>
@@ -195,7 +154,18 @@
             </div>
           </div>
           <div class="row work-grid g-4">
-            <!-- https://youtube.com/shorts/L0TAvSRP4gw?si=0EAbNy3DMHGCAjFH -->
+            <div class="col-md-6 col-lg-4">
+              <div class="ratio ratio-9x16 mb-2" style="border-radius:10px; overflow:hidden; max-height:340px;">
+                <iframe src="https://www.youtube-nocookie.com/embed/8aMHuPf4360?rel=0&modestbranding=1" title="One of Them Came to Kill Me… | THE INCUBUS GAMES (Pilot: Episode 1)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+              <div class="cap">One of Them Came to Kill Me… | THE INCUBUS GAMES (Pilot: Episode 1)</div>
+            </div>
+            <div class="col-md-6 col-lg-4">
+              <div class="ratio ratio-9x16 mb-2" style="border-radius:10px; overflow:hidden; max-height:340px;">
+                <iframe src="https://www.youtube-nocookie.com/embed/L_J8LFqTxIA?rel=0&modestbranding=1" title="The Last Signal (Official Trailer) | Supernatural Thriller Film" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+              </div>
+              <div class="cap">The Last Signal (Official Trailer) | Supernatural Thriller Film</div>
+            </div>
             <div class="col-md-6 col-lg-4">
               <div class="ratio ratio-9x16 mb-2" style="border-radius:10px; overflow:hidden; max-height:340px;">
                 <iframe src="https://www.youtube-nocookie.com/embed/S4niwBFifcU?rel=0&modestbranding=1" title="Cinematic Short Form Vertical 9:16 supernatural micro drama series" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -246,9 +216,9 @@
             </div>
             <div class="col-md-6 col-lg-4">
               <div class="ratio ratio-9x16 mb-2" style="border-radius:10px; overflow:hidden; max-height:340px;">
-                <iframe src="https://www.youtube-nocookie.com/embed/vdwFLeZA1is?rel=0&modestbranding=1" title="Vertcial Claymation Ad | Hair Care Supplement | 9:16" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <iframe src="https://www.youtube-nocookie.com/embed/vdwFLeZA1is?rel=0&modestbranding=1" title="Vertical Claymation Ad | Hair Care Supplement | 9:16" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
               </div>
-              <div class="cap">Vertcial Claymation Ad | Hair Care Supplement | 9:16</div>
+              <div class="cap">Vertical Claymation Ad | Hair Care Supplement | 9:16</div>
             </div>
             <div class="col-md-6 col-lg-4">
               <div class="ratio ratio-9x16 mb-2" style="border-radius:10px; overflow:hidden; max-height:340px;">
@@ -364,8 +334,8 @@
         <div class="container">
           <div class="row">
             <div class="col-12 col-lg-4 mb-3">
-              <a href="#"><img class="d-inline-block align-middle" src="assets/img/icons/logo.png" alt="" /></a>
-              <p class="text-400 my-3">&copy; 2026 Chokas Apps</p>
+              <a href="#"><img class="d-inline-block align-middle" src="assets/img/icons/logo.png" alt="Chokas Apps" /></a>
+              <p class="text-400 my-3">&copy; 2026 Chokas Apps AI Studio</p>
             </div>
           </div>
         </div>
